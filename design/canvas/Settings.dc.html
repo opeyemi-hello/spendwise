@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Settings</title>
+<script src="./support.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+input{font-family:inherit}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;background:{{bg}};color:{{text}}"><div style="flex:1;min-height:0;padding:20px 20px 0;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+<div style="display:flex;align-items:center;gap:12px;min-height:44px"><a href="Home.dc.html" aria-label="Back" style="display:flex"><span style="position:relative;width:40px;height:40px;border-radius:20px;background:{{surf}};border:1px solid {{bd}};color:{{text}};display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span></a><h1 style="margin:0;font-size:22px;font-weight:700;flex:1">Settings</h1><div style="display:flex;gap:8px"></div></div>
+<div style="display:flex;align-items:center;gap:12px;background:{{surf}};border:1px solid {{bd}};border-radius:16px;padding:12px"><span style="width:48px;height:48px;border-radius:24px;background:{{tint}};color:{{pri}};display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px">A</span><div><div style="font-size:16px;font-weight:700">Ada</div><div style="font-size:13px;color:{{muted}}">ada@example.com</div></div></div>
+<div><div style="font-size:13px;font-weight:600;color:{{muted}};margin:0 0 6px 2px">Preferences</div><div style="background:{{surf}};border:1px solid {{bd}};border-radius:16px;padding:0 14px"><div style="display:flex;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid {{bd}};color:{{text}}"><span style="flex:1;font-size:15px">Currency</span><span style="font-size:14px;color:{{muted}}">₦ Naira</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div><div style="display:flex;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid {{bd}};color:{{text}}"><span style="flex:1;font-size:15px">Budget month starts</span><span style="font-size:14px;color:{{muted}}">Day 1</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div><div style="display:flex;align-items:center;gap:12px;min-height:56px"><span style="flex:1;font-size:15px">Theme</span><div style="width:160px"><div style="display:flex;background:{{tint}};border-radius:12px;padding:3px;gap:2px"><span style="flex:1;height:36px;border-radius:10px;background:{{pri}};color:{{onPri}};display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">Light</span><span style="flex:1;height:36px;display:flex;align-items:center;justify-content:center;font-size:14px;color:{{muted}}">Dark</span></div></div></div></div></div>
+<div><div style="font-size:13px;font-weight:600;color:{{muted}};margin:0 0 6px 2px">Alerts and security</div><div style="background:{{surf}};border:1px solid {{bd}};border-radius:16px;padding:0 14px"><div style="display:flex;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid {{bd}};color:{{text}}"><span style="flex:1;font-size:15px">Budget alerts at 80%</span><span style="width:44px;height:26px;border-radius:13px;background:{{pri}};position:relative;flex:none"><span style="position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:10px;background:{{onPri}}"></span></span></div><div style="display:flex;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid {{bd}};color:{{text}}"><span style="flex:1;font-size:15px">Weekly summary</span><span style="width:44px;height:26px;border-radius:13px;background:{{pri}};position:relative;flex:none"><span style="position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:10px;background:{{onPri}}"></span></span></div><div style="display:flex;align-items:center;gap:8px;min-height:52px;color:{{text}}"><span style="flex:1;font-size:15px">App lock</span><span style="width:44px;height:26px;border-radius:13px;background:{{tint}};position:relative;flex:none"><span style="position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:10px;background:{{muted}}"></span></span></div></div></div>
+<div><div style="font-size:13px;font-weight:600;color:{{muted}};margin:0 0 6px 2px">Your data</div><div style="background:{{surf}};border:1px solid {{bd}};border-radius:16px;padding:0 14px"><div style="display:flex;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid {{bd}};color:{{text}}"><span style="flex:1;font-size:15px">Export my data</span><span style="font-size:14px;color:{{muted}}">CSV or PDF</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div><div style="display:flex;align-items:center;gap:8px;min-height:52px;color:{{rTx}}"><span style="flex:1;font-size:15px">Delete account and data</span></div></div></div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"mode":{"editor":"enum","default":"light","options":["light","dark"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const d = this.props.mode === 'dark';
+    return d ? {
+      bg:'#0C1511',surf:'#14211A',text:'#EAF2EC',muted:'#9DB0A4',pri:'#4FBF8F',onPri:'#06241A',tint:'#1C3328',bd:'#24372C',
+      hero:'linear-gradient(135deg,#1F4A37,#14291F)',heroTx:'#EAF2EC',heroPill:'rgba(255,255,255,0.12)',
+      wel:'linear-gradient(180deg,#14291F,#0C1511)',bar:'#3C8A69',scrim:'rgba(0,0,0,0.6)',
+      wBg:'#3A2B0A',wTx:'#FCD34D',wBar:'#FBBF24',rBg:'#3B1212',rTx:'#FCA5A5',rBar:'#F87171',
+      iBg:'#14284F',iTx:'#93C5FD',gBg:'#12301D',gTx:'#86EFAC',nBg:'#2A2D35',nTx:'#D1D5DB'
+    } : {
+      bg:'#F6F4EE',surf:'#FFFFFF',text:'#14211A',muted:'#5B6B62',pri:'#0F6B4A',onPri:'#FFFFFF',tint:'#DDEFE6',bd:'#E3DFD3',
+      hero:'linear-gradient(135deg,#0F6B4A,#0A4D36)',heroTx:'#FFFFFF',heroPill:'rgba(255,255,255,0.18)',
+      wel:'linear-gradient(180deg,#DDEFE6,#F6F4EE)',bar:'#5E9C80',scrim:'rgba(20,33,26,0.45)',
+      wBg:'#FEF3C7',wTx:'#92400E',wBar:'#D97706',rBg:'#FEE2E2',rTx:'#B91C1C',rBar:'#DC2626',
+      iBg:'#DBEAFE',iTx:'#1D4ED8',gBg:'#DCFCE7',gTx:'#166534',nBg:'#E5E7EB',nTx:'#4B5563'
+    };
+  }
+}
+</script>
+</body>
+</html>
